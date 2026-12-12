@@ -1,0 +1,33 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui" xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" x:Class="examen2_JulioRomero.Views.LoginPage" Title="Inicio de sesión">
+    <ScrollView>
+        <VerticalStackLayout Padding="24,32" Spacing="22" MaximumWidthRequest="480">
+            <Border BackgroundColor="#142B49" StrokeThickness="0" StrokeShape="RoundRectangle 24" Padding="24,30">
+                <VerticalStackLayout Spacing="10">
+                    <Border BackgroundColor="#2563EB" StrokeThickness="0" StrokeShape="RoundRectangle 14" WidthRequest="54" HeightRequest="54" HorizontalOptions="Start">
+                        <Label Text="JR" TextColor="White" FontSize="22" FontAttributes="Bold" HorizontalOptions="Center" VerticalOptions="Center"/>
+                    </Border>
+                    <Label Text="DIRECTORIO DIGITAL" TextColor="#A9C7FF" FontSize="12" FontAttributes="Bold"/>
+                    <Label Text="Bienvenido" FontSize="34" FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="Consulta usuarios y administra tu perfil." TextColor="#DCE8FA"/>
+                </VerticalStackLayout>
+            </Border>
+            <Border Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="14">
+                    <Label Text="Iniciar sesión" FontSize="24" FontAttributes="Bold"/>
+                    <Label Text="Ingresa tus credenciales para continuar." Style="{StaticResource Muted}"/>
+                    <Label Text="Usuario" FontAttributes="Bold"/>
+                    <Border Stroke="#DCE5EF" BackgroundColor="#F8FAFC" StrokeShape="RoundRectangle 10" Padding="10,0">
+                        <Entry x:Name="Username" Placeholder="Nombre de usuario"/>
+                    </Border>
+                    <Label Text="Contraseña" FontAttributes="Bold"/>
+                    <Border Stroke="#DCE5EF" BackgroundColor="#F8FAFC" StrokeShape="RoundRectangle 10" Padding="10,0">
+                        <Entry x:Name="Password" Placeholder="Tu contraseña" IsPassword="True"/>
+                    </Border>
+                    <Button x:Name="LoginButton" Text="Iniciar sesión" Clicked="Login"/>
+                    <ActivityIndicator x:Name="Busy" Color="#2563EB" IsVisible="False"/>
+                </VerticalStackLayout>
+            </Border>
+            <Label Text="Directorio de usuarios · Julio Romero" HorizontalOptions="Center" Style="{StaticResource Muted}"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

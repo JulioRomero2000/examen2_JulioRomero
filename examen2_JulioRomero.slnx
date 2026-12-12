@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="examen2_JulioRomero.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>

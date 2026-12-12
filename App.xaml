@@ -1,0 +1,40 @@
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui" xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" x:Class="examen2_JulioRomero.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <Style TargetType="ContentPage">
+                <Setter Property="BackgroundColor" Value="#F1F5F9"/>
+            </Style>
+            <Style TargetType="NavigationPage">
+                <Setter Property="BarBackgroundColor" Value="#142B49"/>
+                <Setter Property="BarTextColor" Value="White"/>
+            </Style>
+            <Style TargetType="Label">
+                <Setter Property="TextColor" Value="#172B45"/>
+                <Setter Property="FontSize" Value="15"/>
+            </Style>
+            <Style TargetType="Button">
+                <Setter Property="BackgroundColor" Value="#2563EB"/>
+                <Setter Property="TextColor" Value="White"/>
+                <Setter Property="CornerRadius" Value="12"/>
+                <Setter Property="HeightRequest" Value="50"/>
+                <Setter Property="FontAttributes" Value="Bold"/>
+                <Setter Property="FontSize" Value="14"/>
+            </Style>
+            <Style TargetType="Entry">
+                <Setter Property="TextColor" Value="#172B45"/>
+                <Setter Property="PlaceholderColor" Value="#64748B"/>
+                <Setter Property="HeightRequest" Value="48"/>
+            </Style>
+            <Style TargetType="Border" x:Key="Card">
+                <Setter Property="BackgroundColor" Value="White"/>
+                <Setter Property="Stroke" Value="#DCE5EF"/>
+                <Setter Property="StrokeShape" Value="RoundRectangle 18"/>
+                <Setter Property="Padding" Value="18"/>
+            </Style>
+            <Style TargetType="Label" x:Key="Muted">
+                <Setter Property="TextColor" Value="#52657B"/>
+                <Setter Property="FontSize" Value="13"/>
+            </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
